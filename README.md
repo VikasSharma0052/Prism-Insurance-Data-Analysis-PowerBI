@@ -1,4 +1,4 @@
-# Prism Insurance Pvt. Ltd. Data Analysis – MS SQL Server & Power BI
+# Prism Insurance Data Analysis – Power BI
 
 ## Project Overview
 
